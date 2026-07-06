@@ -1,0 +1,6 @@
+{
+  "name": "ARYA Live AI Companion",
+  "description": "Real-time Voice-to-Voice AI companion powered by Gemini Live API, featuring a stunning interactive 3D Holographic Girl Avatar with live talking reply lip-syncing, mock background voice services, and a comprehensive Flutter exporter.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
